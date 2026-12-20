@@ -1,7 +1,7 @@
 import time
 from utils import slow_print, show_inventory, pause, show_art, chorus, FIRE, WATER, EARTH, AIR, RESET
 
-def run(inventory):
+def run(inventory, player=None):
   
   slow_print("You don't remember your mother's face anymore.")
   slow_print("You don't remember your father's voice anymore.")

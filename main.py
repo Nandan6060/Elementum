@@ -1,9 +1,13 @@
 from utils import slow_print, pause, show_art, FIRE, WATER, EARTH, AIR, RESET
 import lvl1
+import lvl2
 
-levels = [lvl1.run]
+levels = [lvl1.run, lvl2.run]
 
 inventory = []
+
+player = {"name": "Rowan", "hp": 100, "max_hp": 100,
+          "mastery": {"fire": 1, "water": 1, "earth": 1, "air": 1}}
 
 def title_screen():
   show_art("art/title.txt", AIR)
@@ -14,7 +18,8 @@ def main():
   for level in levels:
     passed = False
     while not passed:
-      passed = level(inventory)
+      player["hp"] = player["max_hp"]
+      passed = level(inventory, player)
 
 if __name__ == "__main__":
   main()
