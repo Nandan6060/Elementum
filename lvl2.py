@@ -109,8 +109,14 @@ def run(inventory, player):
   slow_print(FIRE + "Fire: " + RESET + "There. That is what I was made to be.")
   slow_print(FIRE + "Fire: " + RESET + "I can feel it. Not all of it, but enough.")
 
-  player["mastery"]["fire"] += 1
+  player["mastery"]["fire"] += 2
   player.setdefault("sources", []).append("Hearthfire")
   slow_print(FIRE + f"The Hearthfire is lit. Your control over fire now sharpens! Fire mastery is now {player['mastery']['fire']}." + RESET)
+  pause()
+  slow_print(FIRE + "Fire: " + RESET + "Three sources remain.")
+  slow_print(WATER + "Water: " + RESET + "The sea has stopped moving. Follow the cold.")
+  time.sleep(1)
+  slow_print("Behind the basin, a passage opens in the rock. A faint smell of salt drifts out of it.")
+  slow_print("You follow it out of the mountain.")
   pause()
   return True
