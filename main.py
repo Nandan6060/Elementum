@@ -2,8 +2,9 @@ from utils import slow_print, pause, show_art, FIRE, WATER, EARTH, AIR, RESET
 import lvl1
 import lvl2
 import lvl3
+import lvl4
 
-levels = [lvl1.run, lvl2.run, lvl3.run]
+levels = [lvl1.run, lvl2.run, lvl3.run, lvl4.run]
 
 inventory = []
 
