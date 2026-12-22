@@ -1,6 +1,4 @@
-import time
-from utils import slow_print, pause, FIRE, WATER, EARTH, AIR, RESET
-from combat import make_enemy, fight
+from reqs import *
 
 def run(inventory, player):
   slow_print("The path ends at the edge of the sea.")
@@ -64,6 +62,7 @@ def run(inventory, player):
     slow_print("You climb onto a cold stone, coughing. The wraith is still circling.")
     player["hp"] = player["max_hp"]
     wraith = make_enemy("Brine Wraith", 60, 7, "water")
+  player["hp"] = player["max_hp"]
 
   slow_print("The wraith dissolves into foam and sinks away.")
   slow_print("Where the sea has pulled back, a stair of white stone leads down into the deep.")
@@ -85,6 +84,7 @@ def run(inventory, player):
       break
     slow_print("You fall at the Keeper's foot, soaked and shaking.")
     player["hp"] = player["max_hp"]
+  player["hp"] = player["max_hp"]
 
 
   time.sleep(1)
@@ -121,6 +121,11 @@ def run(inventory, player):
   pause()
   slow_print(WATER + "Water: " + RESET + "Two sources are restored. Two remain.")
   slow_print(EARTH + "Earth: " + RESET + "The Root is next. Mind the ceiling. Mine is not as patient as theirs.")
+  slow_print("Suddenly, a low rumble shakes the ground beneath your feet.")
+  slow_print("The stone beneath the Well splits open, revealing a jagged tunnel sloping deep into the bedrock.")
+  slow_print("Dust and loose gravel rain from the archway as a distant tremor echoes from below.")
+  slow_print(EARTH + "Earth: " + RESET + "Move, Rowan. Before the earth decides to close the door.")
+  slow_print("You steady yourself and descend into the dark caverns of The Root.")
   pause()
   return True
 

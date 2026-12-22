@@ -1,6 +1,4 @@
-import time
-from utils import slow_print, pause, FIRE, WATER, EARTH, AIR, RESET
-from combat import make_enemy, fight
+from reqs import *
 
 def run(inventory, player):
   slow_print("The stone door shuts behind you.")
@@ -8,12 +6,13 @@ def run(inventory, player):
   slow_print("Halfway up the path, a low growl echoes from the rocks. Something charred and fast leaps out of the soot.")
   time.sleep(1)
 
-  hound = make_enemy("Cinder Hound", 40, 6, "fire")
-
-  won = fight(player, hound)
-
-  if not won:
-    return False
+  while True:
+    hound = make_enemy("Cinder Hound", 40, 6, "fire")
+    if fight(player, hound):
+      break
+    slow_print("You scramble to get up, catching your breath. The hound snaps again.")
+    player["hp"] = player["max_hp"]
+  player["hp"] = player["max_hp"]
 
   slow_print("The Cinder Hound crumbles into cold embers. Your palms are still tingling from the fight.")
   slow_print("Up ahead, four dark iron braziers stand in a circle around a sealed obsidian gate.")
@@ -73,6 +72,7 @@ def run(inventory, player):
       break
     slow_print("You come to, aching, at the end of the bridge. The Warden hasn't moved.")
     player["hp"] = player["max_hp"]
+  player["hp"] = player["max_hp"]
 
   time.sleep(1)
   slow_print("The Warden's glow fades. It sinks to its knees, and the stone of its body cools, cracks, and falls away.")

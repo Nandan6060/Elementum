@@ -1,5 +1,4 @@
-import time
-from utils import slow_print, show_inventory, pause, show_art, chorus, FIRE, WATER, EARTH, AIR, RESET
+from reqs import *
 
 def run(inventory, player=None):
   
