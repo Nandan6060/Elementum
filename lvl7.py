@@ -3,8 +3,8 @@ from reqs import *
 def bridge_ambush(player):
   slow_print("Vael flicks a dark crystal shard onto the bridge, black chains erupt toward your ankles.")
   slow_print("How do you react?")
-  slow_print("1. Blast the chains with" + FIRE + "Fire" + RESET + "and" + EARTH + "Earth" + RESET)
-  slow_print("2. Leap over the gorund with a gust of " + AIR + "Air" + RESET)
+  slow_print("1. Blast the chains with " + FIRE + "Fire " + RESET + "and " + EARTH + "Earth" + RESET)
+  slow_print("2. Leap over the ground with a gust of " + AIR + "Air" + RESET)
   slow_print("3. Stand your ground and brace your sword.")
 
   choice = input("> ").strip()
@@ -66,7 +66,7 @@ def run(inventory, player):
   slow_print("Lying on the stones where he stood is a rolled parchment sealed with a burned circle.")
   inventory.append("Siphon Map")
   slow_print("You unroll it. Four faded lines trace from the four sources straight to a jagged mountain peak: the Citadel of Convergence.")
-  slow_print(WATER + "Water: " + RESET + "That's where the thief the channeling the stolen power.")
+  slow_print(WATER + "Water: " + RESET + "That's not the thief's base, its an ancient vault.")
   slow_print(FIRE + "Fire: " + RESET + "The seal on the Citadel gates won't open by force, it's an ancient Convergence lock.")
   slow_print("Rowan: 'Then let's go open it.'")
   pause()
