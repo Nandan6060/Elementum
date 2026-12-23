@@ -36,7 +36,7 @@ def run(inventory, player):
   slow_print(AIR + "Air: " + RESET + "Three wind pipes ring the peak. Tune them back into harmony before the storm blows off the mountain peak.")
   pause()
 
-  tune_wind_pipes(player)
+  tune_wind_pipes()
 
   player["mastery"]["air"] += 1
   slow_print(AIR + f"The gale obeys your breath. Air mastery is now {player['mastery']['air']}." + RESET)
@@ -93,7 +93,7 @@ def run(inventory, player):
 
   player["mastery"]["air"] += 1
   player.setdefault("sources", []).append("Skyspring")
-  slow_print(AIR + f"The Skyspring sings. Air mastey is now {player['mastery']}." + RESET)
+  slow_print(AIR + f"The Skyspring sings. Air mastery is now {player['mastery']['air']}." + RESET)
   pause()
 
   slow_print(FIRE + "Fire: " + RESET + "All four sources are restored.")
