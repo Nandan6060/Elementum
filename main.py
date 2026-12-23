@@ -3,8 +3,9 @@ import lvl1
 import lvl2
 import lvl3
 import lvl4
+import lvl5
 
-levels = [lvl1.run, lvl2.run, lvl3.run, lvl4.run]
+levels = [lvl1.run, lvl2.run, lvl3.run, lvl4.run, lvl5.run]
 
 inventory = []
 

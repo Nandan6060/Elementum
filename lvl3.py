@@ -131,5 +131,5 @@ def run(inventory, player):
 
 if __name__ == "__main__":
   test_player = {"name": "Rowan", "hp": 100, "max_hp": 100,
-                "mastery": {"fire": 2, "water": 1, "earth": 1, "air": 1}}
+                "mastery": {"fire": 3, "water": 1, "earth": 1, "air": 1}}
   run([], test_player)
