@@ -27,7 +27,7 @@ WATER = "\033[94m"
 EARTH = "\033[92m"
 AIR = "\033[90m"
 
-BASE = os.path.dirname(os.path.abspath(__file__))
+BASE = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
 CHUNK = 3 if os.environ.get("SSH_CONNECTION") else 1
 
 def slow_print(text, delay=0.03):
