@@ -67,6 +67,10 @@ def run(inventory, player):
   slow_print("Rowan: Then we push straight through them.")
   slow_print("(Received: Wayfinder Crystal | Max HP +10!)")
   pause()
+  slow_print("You step out of the Temple, holding the Wayfinder Crystal high.")
+  slow_print("Its four colored thread stretch across the black horizon toward a jagged fortress hidden in the storm.")
+  slow_print(AIR + "Air: " + RESET + "I feel the thief's guards, their close Rowan. Stay sharp")
+  pause()
 
 if __name__ == "__main__":
   test_player = {"name": "Rowan", "hp": 120, "max_hp": 120,
