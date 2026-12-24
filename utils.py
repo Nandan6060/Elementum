@@ -3,6 +3,8 @@ import os
 import sys
 import select
 
+os.system("")
+
 try:
   import msvcrt
 

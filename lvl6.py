@@ -65,7 +65,7 @@ def run(inventory, player):
   slow_print("Temple Gurdian: Knowing how to weave the elements together is one thing, learning how to use them in combat is another.")
   pause()
 
-  while not fight(player, make_enemy("Temple Guardian", 130, 12, "None")):
+  while not fight(player, make_enemy("Temple Guardian", 130, 12, None)):
     slow_print("The Guardian lowers its halberd, letting you catch your breath.")
     slow_print("'Again, Chosen One. Use your ability to weave the elements together, don't fight like an apprentice.'")
     pause()
@@ -91,8 +91,9 @@ def run(inventory, player):
   slow_print(FIRE + "Fire: " + RESET + "One of the thief's agent tracked you here")
   slow_print("Rowan: Good. Let them come, I'm done running.")
   pause()
+  return True
 
 if __name__ == "__main__":
   test_player = {"name": "Rowan", "hp": 100, "max_hp": 100,
                 "mastery": {"fire": 3, "water": 3, "earth": 3, "air": 3}}
-run([], test_player)
+  run([], test_player)

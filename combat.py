@@ -75,6 +75,7 @@ def combo_attack(player, enemy):
 def fight(player, enemy):
   slow_print(f"A {enemy['name']} blocks your way!")
   combo_cooldown = 0
+  convergence_used = False
   while player["hp"] > 0 and enemy["hp"] > 0:
     show_status(player, enemy)
 
@@ -86,6 +87,8 @@ def fight(player, enemy):
         options.append((f"Combo (ready in {combo_cooldown})", "combo"))
       else:
         options.append(("Combo", "combo"))
+    if player.get("convergence") and not convergence_used:
+      options.append((f"{FIRE}Con{WATER}ver{EARTH}gen{AIR}ce{RESET} (Ultimate - 1x)", "convergence"))
     options.append(("Sword", "sword"))
     options.append(("Defend", "defend"))
 
@@ -107,6 +110,13 @@ def fight(player, enemy):
       elif combo_attack(player, enemy):
         combo_cooldown = COMBO_COOLDOWN
         used_combo = True
+    elif action == "convergence":
+      convergence_used = True
+      damage = 45
+      enemy["hp"] -= damage
+      enemy["stun"] = 1
+      slow_print(f"{FIRE}Fire{RESET}, {WATER}Water{RESET}, {EARTH}Earth{RESET}, and {AIR}Air{RESET} spiral together—CONVERGENCE!")
+      slow_print(f"Pure white light slams the {enemy['name']} for {damage} damage and stuns it!")
     elif action == "sword":
       damage = 10 + random.randint(0, 3)
       enemy["hp"] -= damage
@@ -149,5 +159,6 @@ def fight(player, enemy):
 
 if __name__ == "__main__":
   test_player = {"name": "Rowan", "hp": 100, "max_hp": 100,
-                 "mastery": {"fire": 3, "water": 3, "earth": 3, "air": 3}}
+                 "mastery": {"fire": 3, "water": 3, "earth": 3, "air": 3},
+                 "convergence": True}
   fight(test_player, make_enemy("Goblin", 80, 6))

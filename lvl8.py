@@ -71,6 +71,8 @@ def run(inventory, player):
   slow_print("Its four colored thread stretch across the black horizon toward a jagged fortress hidden in the storm.")
   slow_print(AIR + "Air: " + RESET + "I feel the thief's guards, their close Rowan. Stay sharp")
   pause()
+  return True
+
 
 if __name__ == "__main__":
   test_player = {"name": "Rowan", "hp": 120, "max_hp": 120,

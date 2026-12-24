@@ -72,6 +72,7 @@ def run(inventory, player):
   pause()
   time.sleep(3)
   cutscene()
+  return True
 
 if __name__ == "__main__":
   test_player = {"name": "Rowan", "hp": 120, "max_hp": 120,

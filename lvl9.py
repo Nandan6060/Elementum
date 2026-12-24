@@ -42,7 +42,9 @@ def run(inventory, player):
   slow_print("???: Welcome Chosen One, Or should I call you Rowan?")
   pause()
 
+  return True
+
 if __name__ == "__main__":
-  test_player = {"name": "Rowan", "hp": 120, "max_hp": 120,
+  test_player = {"name": "Rowan", "hp": 130, "max_hp": 130,
                 "mastery": {"fire": 4, "water": 4, "earth": 4, "air": 4}}
   run([], test_player)
