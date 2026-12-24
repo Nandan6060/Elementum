@@ -1,13 +1,13 @@
 # Elementum
 The elements are falling out of balance and the gods choose you to fix it.
 
-![alt text](<Screenshot 2026-12-25 042830.png>)
+- c:\Users\NANDAN\OneDrive\Desktop\Elemental games\Screenshot 2026-12-25 042830.png
 
 ## How to play
 ### Option 1
 - Download the .exe file from the releases page
 - The following screen will appear 
-![alt text](<715078837-d3984306-7d21-4b58-878d-d4dd930ace79 - Copy.png>)
+- ![alt text](<715078837-d3984306-7d21-4b58-878d-d4dd930ace79 - Copy.png>)
 - Click More info
 - Click Run anyway
 
